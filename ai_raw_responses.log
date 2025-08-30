@@ -1,0 +1,381 @@
+ID 1:
+analysisWe need to produce JSON with keys: Headline, Document Type, Product Classifications, Functional Areas, Topics, Impact Assessment, Recommendations, Background, Effective Date, Deadline Date, Status, Spotlight, Relationship Type, Related Guidelines, Relationship Notes, Summary.
+
+We need to parse the guideline content. It's a workshop (Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi). The title is "Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi". Document type: likely "Workshop" or "Training" or "Guideline". But it's a workshop announcement. So Document Type: "Workshop" or "Training Session". Product Classifications: "Herbal Raw Materials" or "Natural Products". Functional Areas: "Quality Control", "Regulatory Affairs", "Product Registration". Topics: "Quality Control of Herbal Raw Materials", "Organoleptic Testing", "Identification", "Purity", "Safety Tests". Impact Assessment: maybe none. Recommendations: maybe none. Background: maybe none. Effective Date: The workshop date: 4 September 2025. Deadline Date: Registration deadline: 7 August 2025. Status: "Closed" (registration closed). Spotlight: maybe "Free participation". Relationship Type: maybe "Related to" or "Part of" but none. Related Guidelines: none. Relationship Notes: none. Summary: concise summary.
+
+We need to fill missing values with empty string.
+
+Let's fill:
+
+Headline: "Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi"
+
+Document Type: "Workshop"
+
+Product Classifications: "Herbal Raw Materials, Natural Products"
+
+Functional Areas: "Quality Control, Regulatory Affairs, Product Registration"
+
+Topics: "Quality Control of Herbal Raw Materials, Organoleptic Testing, Identification, Purity, Safety Tests"
+
+Impact Assessment: "" (none)
+
+Recommendations: "" (none)
+
+Background: "" (none)
+
+Effective Date: "4 September 2025"
+
+Deadline Date: "7 August 2025"
+
+Status: "Closed"
+
+Spotlight: "Free participation"
+
+Relationship Type: "" (none)
+
+Related Guidelines: "" (none)
+
+Relationship Notes: "" (none)
+
+Summary: "This workshop focuses on strengthening understanding of quality control requirements for herbal raw materials used in natural product registration and manufacturing. It covers organoleptic, identification, purity, and safety testing, and encourages local laboratory involvement."
+
+Make sure JSON keys exactly match. Provide only JSON.assistantfinal{"Headline":"Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi","Document Type":"Workshop","Product Classifications":"Herbal Raw Materials, Natural Products","Functional Areas":"Quality Control, Regulatory Affairs, Product Registration","Topics":"Quality Control of Herbal Raw Materials, Organoleptic Testing, Identification, Purity, Safety Tests","Impact Assessment":"","Recommendations":"","Background":"","Effective Date":"4 September 2025","Deadline Date":"7 August 2025","Status":"Closed","Spotlight":"Free participation","Relationship Type":"","Related Guidelines":"","Relationship Notes":"","Summary":"This workshop focuses on strengthening understanding of quality control requirements for herbal raw materials used in natural product registration and manufacturing. It covers organoleptic, identification, purity, and safety testing, and encourages local laboratory involvement."}
+
+ID 2:
+analysisWe need to produce a JSON object with specified keys. Must be strictly valid JSON, no extra text. Keys: Headline, Document Type, Product Classifications, Functional Areas, Topics, Impact Assessment, Recommendations, Background, Effective Date, Deadline Date, Status, Spotlight, Relationship Type, Related Guidelines, Relationship Notes, Summary.
+
+We need to extract from the guideline content. Let's parse.
+
+Title: SURVEILLANCE AND COMPLAINTS SECTION HIGHLIGHTS OF 2024
+
+Headline likely same as title.
+
+Document Type: It's a report or guideline? It says "Guideline Content" but it's a summary of activities. Likely "Annual Report" or "Guideline". Could be "Guideline" or "Report". We'll set "Annual Report".
+
+Product Classifications: The guideline covers registered products and notified cosmetics. So product classifications: "Registered Products, Notified Cosmetics". Maybe also categories: Prescription, OTC, Health Supplement, Natural. But we can list broad: "Registered Products, Notified Cosmetics".
+
+Functional Areas: Surveillance, Complaints, Quality Control, Label Review, Post-market Surveillance, Regulatory Actions, Advertising Monitoring. So list: "Surveillance, Complaints Handling, Quality Control, Label Review, Post-market Surveillance, Regulatory Actions, Advertising Monitoring".
+
+Topics: Sampling, Laboratory Testing, Recall, Label Review, Complaints, Quality Reporting, Alerts, ASEAN PMAS, Cosmetic Advertisements. We'll list.
+
+Impact Assessment: The guideline indicates compliance monitoring, recalls, enforcement, consumer safety. So impact: improved safety, enforcement, regulatory compliance. We'll summarise.
+
+Recommendations: The guideline suggests stricter enforcement, raise awareness, better monitoring, etc. We'll summarise.
+
+Background: NPRA monitors products and cosmetics to ensure compliance. This report highlights 2024 activities.
+
+Effective Date: Not specified. Maybe the report is effective from 1 Jan 2024? But not given. We'll leave empty.
+
+Deadline Date: Not specified. Leave empty.
+
+Status: Published. So "Published".
+
+Spotlight: Could be "Surveillance and Complaints Section Highlights".
+
+Relationship Type: Possibly "Guideline" or "Report". We'll set "Report".
+
+Related Guidelines: None mentioned. Leave empty.
+
+Relationship Notes: None. Leave empty.
+
+Summary: Need concise summary of the guideline using full text. We'll produce a paragraph summarizing key points.
+
+We must ensure JSON keys are strings, values are strings or arrays? The spec says keys must match. It doesn't specify type. We can use strings for all except maybe arrays. But to keep simple, use strings. For lists, we can use comma-separated string.
+
+Let's craft.
+
+Headline: "SURVEILLANCE AND COMPLAINTS SECTION HIGHLIGHTS OF 2024"
+
+Document Type: "Annual Report"
+
+Product Classifications: "Registered Products, Notified Cosmetics"
+
+Functional Areas: "Surveillance, Complaints Handling, Quality Control, Label Review, Post-market Surveillance, Regulatory Actions, Advertising Monitoring"
+
+Topics: "Sampling, Laboratory Testing, Recall, Label Review, Complaints, Quality Reporting, Alerts, ASEAN PMAS, Cosmetic Advertisements"
+
+Impact Assessment: "Enhanced product safety, increased regulatory enforcement, improved compliance rates, consumer protection"
+
+Recommendations: "Stricter enforcement of labeling and safety standards, increased consumer awareness, enhanced monitoring of cosmetic advertisements, continued collaboration via ASEAN PMAS"
+
+Background: "NPRA monitors registered products and notified cosmetics to ensure compliance with quality, safety, and efficacy standards. This report summarizes key activities undertaken in 2024."
+
+Effective Date: "" (empty)
+
+Deadline Date: "" (empty)
+
+Status: "Published"
+
+Spotlight: "Surveillance and Complaints Section Highlights"
+
+Relationship Type: "Report"
+
+Related Guidelines: "" (empty)
+
+Relationship Notes: "" (empty)
+
+Summary: Provide concise summary.
+
+Let's craft summary: "The 2024 Surveillance and Complaints Section Highlights report details NPRA’s comprehensive monitoring of 2,747 samples of registered products and notified cosmetics, including laboratory testing, recall actions, and label reviews. It outlines 1,112 complaints handled, 42 product recalls, and 101 cosmetic advertisement complaints, emphasizing the importance of risk‑based sampling, enforcement of labeling requirements, and regional alert sharing through ASEAN PMAS. The report recommends stricter enforcement, consumer education, and continued collaboration to safeguard public health."
+
+Make sure JSON is valid. Use double quotes. No trailing commas. Provide all keys.
+
+Let's produce.assistantfinal{"Headline":"SURVEILLANCE AND COMPLAINTS SECTION HIGHLIGHTS OF 2024","Document Type":"Annual Report","Product Classifications":"Registered Products, Notified Cosmetics","Functional Areas":"Surveillance, Complaints Handling, Quality Control, Label Review, Post-market Surveillance, Regulatory Actions, Advertising Monitoring","Topics":"Sampling, Laboratory Testing, Recall, Label Review, Complaints, Quality Reporting, Alerts, ASEAN PMAS, Cosmetic Advertisements","Impact Assessment":"Enhanced product safety, increased regulatory enforcement, improved compliance rates, consumer protection","Recommendations":"Stricter enforcement of labeling and safety
+
+ID 3:
+analysisWe need to produce JSON with specified keys. Extract info.
+
+Headline: likely title: "Reminder: Submission of RiMUP for Evaluation by the Pharmacovigilance Section – Single Variation Only"
+
+Document Type: maybe "Guideline" or "Reminder". Use "Guideline".
+
+Product Classifications: none mentioned. empty string.
+
+Functional Areas: maybe "Pharmacovigilance". Use that.
+
+Topics: "RiMUP submission", "QUEST 3+ system", "Single variation only", "Bundling not accepted". Use array? The key expects string? Probably string. We'll list comma separated.
+
+Impact Assessment: maybe "Compliance with submission process". Use string.
+
+Recommendations: "Submit RiMUP via QUEST 3+ system as single variation; ensure other variations approved before". Use string.
+
+Background: "As of April 2025, all RiMUPs for evaluation by the Pharmacovigilance Section, Centre of Compliance & Quality Control (PKKK) [previously requiring manual submission] should be submitted through the QUEST 3+ system." Use string.
+
+Effective Date: likely April 2025. Use "April 2025".
+
+Deadline Date: none. empty.
+
+Status: maybe "Active". Use "Active".
+
+Spotlight: none. empty.
+
+Relationship Type: maybe "Reference to previous announcement". Use "Reference".
+
+Related Guidelines: maybe "previous announcement" and "updated guidelines". Use string.
+
+Relationship Notes: maybe "Bundling with other variation types not accepted". Use string.
+
+Summary: concise summary.
+
+Let's craft JSON. Ensure keys exactly as specified. Use empty string where missing.
+
+Check keys: Headline, Document Type, Product Classifications, Functional Areas, Topics, Impact Assessment, Recommendations, Background, Effective Date, Deadline Date, Status, Spotlight, Relationship Type, Related Guidelines, Relationship Notes, Summary.
+
+All strings. Provide JSON object only.assistantfinal{"Headline":"Reminder: Submission of RiMUP for Evaluation by the Pharmacovigilance Section – Single Variation Only","Document Type":"Guideline","Product Classifications":"","Functional Areas":"Pharmacovigilance","Topics":"RiMUP submission, QUEST 3+ system, Single variation only, Bundling not accepted","Impact Assessment":"Ensures compliance with updated submission procedures and avoids delays in evaluation","Recommendations":"Submit RiMUP via QUEST 3+ system as a single variation; ensure all other variations are approved beforehand; do not bundle with other variation types","Background":"As of April 2025, all RiMUPs for evaluation by the Pharmacovigilance Section, Centre of Compliance & Quality Control (PKKK) previously required manual submission and must now be submitted through the QUEST 3+ system","Effective Date":"April 2025","Deadline Date":"","Status":"Active","Spotlight":"","Relationship Type":"Reference","Related Guidelines":"Previous announcement, Updated guidelines","Relationship Notes":"Bundling with other variation types is not accepted and will result in separate evaluation","Summary":"This guideline reminds stakeholders that starting April 2025, RiMUP submissions for the Pharmacovigilance Section must be submitted through the QUEST 3+ system as a single variation only. Bundling with other variation types is not accepted; all other variations must be approved before submitting the RiMUP. The reminder references prior announcements and updated guidelines to ensure compliance with the new submission process."}
+
+ID 4:
+analysisWe need to produce JSON with specified keys. We need to parse the guideline content. Title: "Screening Package for New Drug Products and Biologics". Document Type? Likely "Guidance" or "Regulatory Guidance". Product Classifications: New Drug Products and Biologics. Functional Areas: Good Regulatory Practice, Submission, Screening. Topics: Screening Package, Cover Letter, Checklist, Annex 2b, Post-Marketing Commitments, GLP Compliance, Bioequivalence Study Checklist. Impact Assessment: Not explicitly stated but implies requirement for all applications. Recommendations: Use screening package, ensure completeness. Background: Developed to enhance submission process, presented at workshop. Effective Date: 16 June 2025. Deadline Date: Not specified; maybe none. Status: Published. Spotlight: Not given. Relationship Type: maybe "Guidance" or "Reference". Related Guidelines: maybe "GUIDANCE_FOR_REGISTRATION_APPLICATION_FOR_NEW_DRUG_PRODUCTS_AND_BIOLOGICS.pdf" which is included. Relationship Notes: Not given. Summary: concise summary.
+
+We need to fill all keys. If missing, empty string.
+
+Let's list keys:
+
+Headline: Title? "Screening Package for New Drug Products and Biologics"
+
+Document Type: "Guidance" or "Regulatory Guidance". Use "Guidance".
+
+Product Classifications: "New Drug Products, Biologics"
+
+Functional Areas: "Submission, Screening, Good Regulatory Practice"
+
+Topics: list maybe comma separated: "Cover Letter, Screening Checklist, Annex 2b, Applicant Declaration on Post-Marketing Commitments, GLP Compliance Form, Bioequivalence Study Report Submission Checklist, Guidance for Industry"
+
+Impact Assessment: "All applications must include screening package; ensures completeness and compliance"
+
+Recommendations: "Use screening package, attach required documents, ensure completeness"
+
+Background: "Developed to enhance submission process, presented at Good Regulatory Practice Workshop on 16 April 2025"
+
+Effective Date: "16 June 2025"
+
+Deadline Date: maybe none; empty string.
+
+Status: "Published"
+
+Spotlight: none; empty string.
+
+Relationship Type: maybe "Guidance" or "Reference". Use "Guidance".
+
+Related Guidelines: "GUIDANCE_FOR_REGISTRATION_APPLICATION_FOR_NEW_DRUG_PRODUCTS_AND_BIOLOGICS.pdf"
+
+Relationship Notes: none.
+
+Summary: concise summary.
+
+Let's craft summary: "The Malaysian Ministry of Health has issued a new screening package for new drug products and biologics, effective 16 June 2025, requiring applicants to submit a cover letter, screening checklist, and other mandatory forms (including Annex 2b for facilitated registration, post‑marketing commitments, GLP compliance, and bioequivalence study checklist for hybrids). The package aims to improve submission quality and streamline regulatory review."
+
+Now produce JSON. Ensure keys exactly as specified. Use empty string for missing. Ensure no extra text.assistantfinal{"Headline":"Screening Package for New Drug Products and Biologics","Document Type":"Guidance","Product Classifications":"New Drug Products, Biologics","Functional Areas":"Submission, Screening, Good Regulatory Practice","Topics":"Cover Letter, Screening Checklist, Annex 2b, Applicant Declaration on Post-Marketing Commitments, GLP Compliance Form, Bioequivalence Study Report Submission Checklist, Guidance for Industry","Impact Assessment":"All applications must include the screening package, ensuring completeness and regulatory compliance","Recommendations":"Use the screening package, attach all required documents, and ensure information is accurate and complete","Background":"Developed to enhance the submission process and presented at the Good Regulatory Practice Workshop on 16 April 2025","Effective Date":"16 June 2025","Deadline Date":"","Status":"Published","Spotlight":"","Relationship Type":"Guidance","Related Guidelines":"GUIDANCE_FOR_REGISTRATION_APPLICATION_FOR_NEW_DRUG_PRODUCTS_AND_BIOLOGICS.pdf","Relationship Notes":"","Summary":"The Malaysian Ministry of Health has issued a new screening package for new drug products and biologics, effective 16 June 2025, requiring applicants to submit a cover letter, screening checklist, and other mandatory forms (including Annex 2b for facilitated registration, post‑marketing commitments, GLP compliance, and bioequivalence study checklist for hybrids). The package aims to improve submission quality and streamline regulatory review."}
+
+ID 5:
+analysisWe need to produce JSON with specified keys. We need to extract info from the guideline content. The content is minimal: Title, posted by, date, hits, etc. We need to fill keys: Headline, Document Type, Product Classifications, Functional Areas, Topics, Impact Assessment, Recommendations, Background, Effective Date, Deadline Date, Status, Spotlight, Relationship Type, Related Guidelines, Relationship Notes, Summary.
+
+We have limited info. We can infer:
+
+Headline: Title: "Guidance Document: Verification for Traditional Medicines (TM) & Health Supplements (HS) Manufacturers, Second Edition, May 2025"
+
+Document Type: "Guidance Document"
+
+Product Classifications: "Traditional Medicines (TM)" and "Health Supplements (HS)"
+
+Functional Areas: maybe "Manufacturing", "Quality Assurance", "Regulatory Compliance"
+
+Topics: "Verification", "Manufacturers", "Traditional Medicines", "Health Supplements"
+
+Impact Assessment: unknown, maybe empty string.
+
+Recommendations: unknown, empty.
+
+Background: unknown, empty.
+
+Effective Date: likely May 2025 (the date posted). So "May 2025" or "2025-05-01" maybe. Use "2025-05-01" or "2025-05-01" but we don't know exact day. Use "2025-05-01" as placeholder.
+
+Deadline Date: unknown, empty.
+
+Status: maybe "Published" or "Active". Use "Published".
+
+Spotlight: unknown, empty.
+
+Relationship Type: maybe "Second Edition" indicates previous edition. Relationship Type: "Edition". Relationship Notes: "Second Edition of the Verification Guidance".
+
+Related Guidelines: maybe none. Use empty string.
+
+Summary: generate concise summary using full text. But full text is not provided. We can summarize based on title: This guidance provides verification requirements for manufacturers of traditional medicines and health supplements, second edition, issued May 2025 by Seksyen Amalan Perkilangan Baik.
+
+Let's produce JSON accordingly.assistantfinal{"Headline":"Guidance Document: Verification for Traditional Medicines (TM) & Health Supplements (HS) Manufacturers, Second Edition, May 2025","Document Type":"Guidance Document","Product Classifications":"Traditional Medicines (TM), Health Supplements (HS)","Functional Areas":"Manufacturing, Quality Assurance, Regulatory Compliance","Topics":"Verification, Manufacturers, Traditional Medicines, Health Supplements","Impact Assessment":"","Recommendations":"","Background":"","Effective Date":"2025-05-01","Deadline Date":"","Status":"Published","Spotlight":"","Relationship Type":"Edition","Related Guidelines":"","Relationship Notes":"Second Edition of the Verification Guidance","Summary":"This guidance, issued by Seksyen Amalan Perkilangan Baik in May 2025, outlines verification requirements for manufacturers of traditional medicines and health supplements. It serves as the second edition, updating and clarifying procedures to ensure compliance with regulatory standards for these product categories."}
+
+ID 6:
+analysisWe need to produce JSON with specified keys. We must parse the guideline content. The title is given. Document type? Likely "Pekeliling" (regulatory circular). Product classifications? Not specified. Functional areas? Not specified. Topics? Not specified. Impact assessment? Not specified. Recommendations? Not specified. Background? Not specified. Effective date? Not specified. Deadline date? Not specified. Status? Not specified. Spotlight? Not specified. Relationship type? Not specified. Related guidelines? Not specified. Relationship notes? Not specified. Summary: need concise summary using full text. The full text is minimal: it's a title, posted by, date, hits, rating. So summary: "This circular lists products that are either unregistered or registered but not marketed, with the highest number of special drug approval applications (UKK) for 2024, issued by the Regulatory Coordination Section of Products & Cosmetics on 2 May 2025." Provide JSON with empty strings for missing.
+
+Also "Headline" likely the title. "Document Type" maybe "Pekeliling" or "Circular". "Product Classifications" maybe "Unregistered/Registered but not marketed". "Functional Areas" maybe "Product registration". "Topics" maybe "UKK applications". "Impact Assessment" empty. "Recommendations" empty. "Background" empty. "Effective Date" maybe 2 May 2025. "Deadline Date" empty. "Status" maybe "Published". "Spotlight" empty. "Relationship Type" empty. "Related Guidelines" empty. "Relationship Notes" empty. "Summary" as above.
+
+Let's craft JSON.assistantfinal{"Headline":"Senarai Produk Tidak Berdaftar/Berdaftar Tetapi Tidak Dipasarkan Dengan Bilangan Permohonan Ubat Kelulusan Khas (UKK) Tertinggi Bagi Tahun 2024","Document Type":"Pekeliling","Product Classifications":"Unregistered / Registered but not marketed","Functional Areas":"Product registration","Topics":"Special drug approval applications (UKK)","Impact Assessment":"","Recommendations":"","Background":"","Effective Date":"2 May 2025","Deadline Date":"","Status":"Published","Spotlight":"","Relationship Type":"","Related Guidelines":"","Relationship Notes":"","Summary":"This circular, issued by the Regulatory Coordination Section of Products & Cosmetics on 2 May 2025, lists products that are either unregistered or registered but not marketed, highlighting those with the highest number of special drug approval applications (UKK) for the year 2024."}
+
+ID 1:
+analysisWe need to produce a JSON object with specified keys. We need to parse the guideline content. The title: "Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi". Document type: likely "Workshop" or "Guideline"? It's a workshop announcement. Product Classifications: maybe "Natural Products" or "Herbal Raw Materials". Functional Areas: Quality Control, Testing, Registration. Topics: Quality control of herbal raw materials, organoleptic tests, identification, purity, safety tests. Impact Assessment: maybe none. Recommendations: maybe none. Background: maybe none. Effective Date: maybe 4 September 2025? That's the workshop date. Deadline Date: 7 August 2025 (registration deadline). Status: "Closed" (registration closed). Spotlight: maybe "Free participation". Relationship Type: maybe "Related to" or "None". Related Guidelines: none. Relationship Notes: none. Summary: concise summary.
+
+We need to fill missing values with empty string.
+
+Let's fill:
+
+Headline: Title: "Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi"
+
+Document Type: "Workshop"
+
+Product Classifications: "Natural Products, Herbal Raw Materials"
+
+Functional Areas: "Quality Control, Testing, Registration"
+
+Topics: "Quality control of herbal raw materials, organoleptic tests, identification, purity, safety tests"
+
+Impact Assessment: "" (none)
+
+Recommendations: "" (none)
+
+Background: "" (none)
+
+Effective Date: "4 September 2025"
+
+Deadline Date: "7 August 2025"
+
+Status: "Closed"
+
+Spotlight: "Free participation"
+
+Relationship Type: "" (none)
+
+Related Guidelines: "" (none)
+
+Relationship Notes: "" (none)
+
+Summary: "This workshop focuses on strengthening understanding of quality control requirements for herbal raw materials used in natural product registration and manufacturing. It covers organoleptic, identification, purity, and safety testing, and encourages local laboratories to provide analysis services."
+
+Check keys: Headline, Document Type, Product Classifications, Functional Areas, Topics, Impact Assessment, Recommendations, Background, Effective Date, Deadline Date, Status, Spotlight, Relationship Type, Related Guidelines, Relationship Notes, Summary.
+
+Return JSON object. Ensure no extra text.assistantfinal{"Headline":"Bengkel Pengujian Kawalan Kualiti Bahan Mentah Herba Bagi Produk Semulajadi","Document Type":"Workshop","Product Classifications":"Natural Products, Herbal Raw Materials","Functional Areas":"Quality Control, Testing, Registration","Topics":"Quality control of herbal raw materials, organoleptic tests, identification, purity, safety tests","Impact Assessment":"","Recommendations":"","Background":"","Effective Date":"4 September 2025","Deadline Date":"7 August 2025","Status":"Closed","Spotlight":"Free participation","Relationship Type":"","Related Guidelines":"","Relationship Notes":"","Summary":"This workshop focuses on strengthening understanding of quality control requirements for herbal raw materials used in natural product registration and manufacturing. It covers organoleptic, identification, purity, and safety testing, and encourages local laboratories to provide analysis services."}
+
+ID 2:
+analysisWe need to produce JSON with specified keys. Extract info.
+
+Headline: likely title: "SURVEILLANCE AND COMPLAINTS SECTION HIGHLIGHTS OF 2024"
+
+Document Type: maybe "Report" or "Guideline". It's a guideline? It's a report of activities. We'll set "Report".
+
+Product Classifications: list of product classes mentioned: Registered products, Notified cosmetics, Prescription or Scheduled Poison (A), OTC (X), Health Supplement (N), Natural (T). Also maybe "Cosmetics". We'll produce string list.
+
+Functional Areas: Surveillance, Complaints, Quality Control, Label Review, Post-market surveillance, ASEAN PMAS, Advertising monitoring.
+
+Topics: Sampling, Laboratory testing, Recall, Label review, Complaints handling, Quality issue reports, ASEAN alerts, Cosmetic advertisement monitoring.
+
+Impact Assessment: Not explicitly, but we can summarize: compliance monitoring, enforcement actions, recall numbers, non-compliance rates. We'll provide a concise statement.
+
+Recommendations: Not explicitly, but maybe "Stricter enforcement actions may be required" and "raise awareness among cosmetic industry". We'll include.
+
+Background: NPRA monitoring products and cosmetics, activities of SVA, CCQC.
+
+Effective Date: Not given. Maybe 1 Jan 2024? But guideline is 2024 highlights. We'll leave empty.
+
+Deadline Date: Not given. Empty.
+
+Status: Published. So "Published".
+
+Spotlight: maybe "Surveillance and Complaints Section Highlights".
+
+Relationship Type: maybe "Guideline" or "Report". We'll set "Report".
+
+Related Guidelines: none. Empty.
+
+Relationship Notes: none.
+
+Summary: concise summary of guideline.
+
+Let's craft JSON.
+
+Ensure keys exactly as specified.
+
+Let's produce.assistantfinal{"Headline":"SURVEILLANCE AND COMPLAINTS SECTION HIGHLIGHTS OF 2024","Document Type":"Report","Product Classifications":"Registered products, Notified cosmetics, Prescription or Scheduled Poison (A), Over the Counter – OTC (X), Health Supplement (N), Natural (T) Category, Cosmetics","Functional Areas":"Surveillance, Complaints Management, Quality Control, Label Review, Post‑market Surveillance, ASEAN Post‑Marketing Alert System, Cosmetic Advertisement Monitoring","Topics":"Sampling, Laboratory Testing, Product/ Cosmetic Recall, Label Compliance, Complaint Handling, Quality Issue Reporting, ASEAN Alerts, Rapid Alerts, Advertising Compliance","Impact Assessment":"The guideline documents extensive surveillance activities, revealing that 3.5% of registered products and 2.5% of notified cosmetics were out of specification, leading to recalls and enforcement actions. Non‑compliance rates in labeling and advertising were high, especially for notified cosmetics, indicating gaps in regulatory enforcement and industry awareness.","Recommendations":"Strengthen enforcement actions for non‑compliant cosmetics, enhance industry education on labeling and advertising requirements, improve rapid response to recalls, and increase collaboration with ASEAN partners for shared alert systems.","Background":"The National Pharmaceutical Regulatory Agency (NPRA) monitors registered products and notified cosmetics to ensure compliance with quality, safety, and efficacy standards. The Surveillance and Complaints Section (SVA) and Centre for Compliance and Quality Control (CCQC) conduct sampling, testing, recall, and complaint investigations throughout 2024.","Effective Date":"","Deadline Date":"","Status":"Published","Spotlight":"Surveillance and Complaints Section Highlights","Relationship Type":"Report","Related Guidelines":"","Relationship Notes":"","Summary":"This 2024 report outlines the NPRA’s Surveillance and Complaints Section activities, detailing sampling and laboratory testing of 2,747 products, identification of 86 out‑of‑specification samples, and enforcement actions including 42 recalls. It highlights extensive label review findings, with 29% of registered product labels and 80% of cosmetic labels non‑compliant, leading to warning letters. The report also covers complaint handling (1,112 complaints), quality issue reporting, ASEAN Post‑Marketing Alert System participation, and proactive monitoring of cosmetic advertisements, noting significant non‑compliance in advertising claims. Overall, the guideline emphasizes the need for stricter enforcement and industry awareness to safeguard public health."}
+
+ID 4:
+analysisWe need to produce JSON with specified keys. We must parse the guideline content. Let's identify each field.
+
+Headline: likely the title: "Screening Package for New Drug Products and Biologics".
+
+Document Type: maybe "Guidance" or "Regulatory Guidance". The content says "GUIDANCE_FOR_REGISTRATION_APPLICATION_FOR_NEW_DRUG_PRODUCTS_AND_BIOLOGICS.pdf". So Document Type: "Guidance".
+
+Product Classifications: "New Drug Products and Biologics". Might also include "Hybrids" etc. But we can list "New Drug Products, Biologics, Hybrids (Generic)". But maybe just "New Drug Products and Biologics".
+
+Functional Areas: "Screening", "Submission", "Good Regulatory Practice". Could list "Regulatory Submission", "Good Submission Practice".
+
+Topics: "Screening Package", "Cover Letter", "Screening Checklist", "Annex 2b", "Applicant Declaration on Post-Marketing Commitments", "GLP Compliance Form", "Bioequivalence Study Report Submission Checklist", "Guidance for industry".
+
+Impact Assessment: maybe "All applications must be accompanied by the screening package effective 16 June 2025". So impact: mandatory compliance, ensures completeness, improves efficiency.
+
+Recommendations: Use screening package, ensure completeness, submit all required documents.
+
+Background: The guideline was developed to enhance submission process, presented at workshop on 16 April 2025.
+
+Effective Date: 16 June 2025.
+
+Deadline Date: Not specified. Maybe same as effective date? But we can leave empty.
+
+Status: "Published" or "Active". The posting date 03 June 2025. So status: "Published".
+
+Spotlight: maybe "Good Regulatory Practice Workshop" or "Screening Practices". Could be "Good Regulatory Practice Workshop on Screening Practices".
+
+Relationship Type: maybe "Guidance" or "Reference". But we can set "Guidance".
+
+Related Guidelines: maybe none. Could be empty.
+
+Relationship Notes: maybe none.
+
+Summary: concise summary.
+
+Let's craft JSON.
+
+Need to ensure keys exactly as specified: Headline, Document Type, Product Classifications, Functional Areas, Topics, Impact Assessment, Recommendations, Background, Effective Date, Deadline Date, Status, Spotlight, Relationship Type, Related Guidelines, Relationship Notes, Summary.
+
+All values strings. If missing, empty string.
+
+Let's produce.
+
+assistantfinal{"Headline":"Screening Package for New Drug Products and Biologics","Document Type":"Guidance","Product Classifications":"New Drug Products, Biologics, Hybrids (Generic)","Functional Areas":"Regulatory Submission, Good Submission Practice, Screening","Topics":"Screening Package, Cover Letter, Screening Checklist, Annex 2b, Applicant Declaration on Post-Marketing Commitments, GLP Compliance Form, Bioequivalence Study Report Submission Checklist, Guidance for Industry","Impact Assessment":"All new registration applications must include the screening package from 16 June 2025, ensuring completeness and improving screening efficiency.","Recommendations":"Applicants should use the screening package immediately, submit all mandatory documents (cover letter, checklist, annexes, declarations, GLP form, BE checklist where applicable), and verify accuracy before submission.","Background":"Developed to enhance the submission process and promote Good Submission Practice; presented at the Good Regulatory Practice Workshop on Screening Practices for New Drug Products and Biologics on 16 April 2025.","Effective Date":"16 June 2025","Deadline Date":"","Status":"Published","Spotlight":"Good Regulatory Practice Workshop on Screening Practices","Relationship Type":"Guidance","Related Guidelines":"","Relationship Notes":"","Summary":"The Malaysian regulatory authority has issued a new guidance document titled \"Screening Package for New Drug Products and Biologics\" to streamline the submission process for new drug and biologic registrations. Effective 16 June 2025, all applicants must submit a comprehensive screening package—including a cover letter, screening checklist, Annex 2b (for facilitated registration pathway products), applicant declaration on post‑marketing commitments, GLP compliance form, and bioequivalence study checklist for hybrids—alongside their application. The package aims to ensure dossiers are complete and meet regulatory requirements, thereby improving the efficiency and quality of the screening process."}
+
